@@ -4,6 +4,12 @@
 
 Please visit the <a href="https://github.com/sanni/cartreader/wiki/Overview">OSCR wiki</a> for general instructions on how to set up and use the dumper. The following more specified instructions were written using release V15.0, which was released on June 30, 2025.
 
+## Add the Latest MD.ino File
+
+Make sure in your Cart_Reader folder, the Mega Drive .ino file is the most up-to-date at this link: https://github.com/sanni/cartreader/blob/master/Cart_Reader/MD.ino
+
+At the time of writing (8/20/2025) the latest release does not include the latest version of this file.
+
 ## Enable Flashrom Programmer in Arduino Code
 
 You need to enable the Flash options in the Config.h file of the Arduino code when you program your OSCR. As of release V15.0, these are found at line 184, 191, and 192.
@@ -12,17 +18,11 @@ You need to enable the Flash options in the Config.h file of the Arduino code wh
 
 Just remove the "//" before each of these lines to enable them. Make sure the rest of the config options are correct, then upload them to your OSCR.
 
-Note: If you get a compiler error, you may need to disable other modules that are currently enabled that you aren't using. For me, I was getting "content mismatch" errors until I disabled one extra module (I disabled the Master System module).
-
-## Add the Latest MD.ino File
-
-Make sure in your Cart_Reader folder, the Mega Drive .ino file is the most up-to-date at this link: https://github.com/sanni/cartreader/blob/master/Cart_Reader/MD.ino
-
-At the time of writing (8/20/2025) the latest release does not include the latest version of this file.
-
 ## Update the OSCR
 
 Now, compile and upload the Cart_reader file to your OSCR.
+
+Note: If you get a compiler error when trying to upload the Cart_Reader file, you may need to disable other modules that are currently enabled that you aren't using (by adding "//" before the module you want to disable in the Config.h file). For me, I was getting "content mismatch" errors until I disabled one extra module (I disabled the Master System module).
 
 # Step 2: Load ROM/Save onto SD Card (if Required)
 

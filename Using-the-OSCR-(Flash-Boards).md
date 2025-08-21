@@ -18,11 +18,11 @@ Once you've done so, put the SD card into the OSCR and turn it on.
 
 # Step 2: Configure your Flash Board
 
-Make sure your board is in the correct configuration for the game you want to make, which for this board is just making sure the jumper for the ROM size is set correctly.
+Make sure your board is in the correct configuration for the game you want to make, which for this board is just making sure the jumper for the ROM size is set correctly. Then place your cart (with a shell, ideally) in the slot.
 
 # Step 3: Program the Game
 
-On the OSCR, navigate to Mega Drive/Genesis > Flash CFI. The OSCR will read the game loaded on the board (if there is one already flashed), then prompt you to select the file to flash. Navigate to where you saved the ROM file, and flash the board. It may take a while to program. If at any point the programming hangs at "Writing flash", your cart may not be placed in the socket properly, or you may have a soldering issue somewhere on your cartridge.
+On the OSCR, navigate to Mega Drive/Genesis > Flash CFI. The OSCR will read the game loaded on the board (if there is one already flashed), then prompt you to select the new file to flash. Navigate to where you saved the ROM file, and flash the board. It may take a while to program. If at any point the programming hangs at "Writing flash", your cart may not be placed in the socket properly, or you may have a soldering issue somewhere on your cartridge.
 
 # Step 4: Program the RAM (Optional)
 

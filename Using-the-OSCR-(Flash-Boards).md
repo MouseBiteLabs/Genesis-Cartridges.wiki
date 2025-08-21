@@ -20,7 +20,7 @@ Just remove the "//" before each of these lines to enable them. Make sure the re
 
 ## Update the OSCR
 
-Now, compile and upload the Cart_reader file to your OSCR.
+Now, compile and upload the Cart_Reader file to your OSCR.
 
 Note: If you get a compiler error when trying to upload the Cart_Reader file, you may need to disable other modules that are currently enabled that you aren't using (by adding "//" before the module you want to disable in the Config.h file). For me, I was getting "content mismatch" errors until I disabled one extra module (I disabled the Master System module).
 

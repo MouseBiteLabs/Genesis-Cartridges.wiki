@@ -3,8 +3,7 @@
 [[Troubleshooting Tips]]                                                                  
 [Discord Server](https://discord.gg/Y5aDvCcpbX)   
 
-# How to Program Games
-[[Preparing the ROM]]                           
+# How to Program Games                        
 [[Using the OSCR (Flash Boards)]]                                 
 [[Using the T48 (Flash Boards)]]                           
 [[Programming UV EPROMs]]                                                         

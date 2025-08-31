@@ -5,7 +5,8 @@
 
 # How to Program Games                        
 [[Using the OSCR (Flash Boards)]]                                 
-[[Using the T48 (Flash Boards)]]                           
+[[Using the T48 (Flash Boards)]]
+[[Preparing the ROM]]                           
 [[Programming UV EPROMs]]                                                         
 
 # How to Order PCBs   
